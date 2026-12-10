@@ -1,0 +1,23 @@
+{
+  "name": "Report Hub",
+  "short_name": "RH",
+  "description": "검증 가능한 AI·비즈니스 보고서 허브",
+  "lang": "ko",
+  "start_url": "archive/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#3182F6",
+  "icons": [
+    {
+      "src": "assets/favicon-192x192.png?v=20260812-report-hub-logo2",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-512x512.png?v=20260812-report-hub-logo2",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
