@@ -894,7 +894,10 @@ footer {
         <section class="archive-spotlight-column" aria-labelledby="featured-title">
           <div class="archive-spotlight-column-head"><span class="archive-spotlight-star" aria-hidden="true">★</span><h2 id="featured-title">추천 리포트</h2><small>최대 3개</small></div>
           <div class="archive-spotlight-list" id="archiveFeaturedList">
-<p class="archive-spotlight-empty" style="padding:12px 0;color:#5f5f66">아직 보고서가 없습니다.</p>
+<a class="archive-spotlight-item" data-featured-fallback-item data-spotlight-report-id="261210-marketing-core-guide" href="../reports/261210-marketing-core-guide/">
+      <span class="archive-spotlight-rank" aria-hidden="true">01</span>
+      <span class="archive-spotlight-copy"><small>비즈니스 · 261210</small><strong>마케팅코어 가이드: 고객은 누구이고, 어디서 막히고, 나는 어떻게 해결하는가</strong></span>
+    </a>
 </div>
         </section>
         <section class="archive-spotlight-column" aria-labelledby="popular-title">
@@ -923,12 +926,12 @@ footer {
         <div class="archive-taxonomy-group">
           <h3>카테고리</h3>
           <div class="archive-category-list">
-<button class="archive-category" type="button" data-category-filter="all"><span>전체</span><b>0</b></button>
+<button class="archive-category" type="button" data-category-filter="all"><span>전체</span><b>1</b></button>
 <button class="archive-category" type="button" data-category-filter="AI"><span>AI</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="게임"><span>게임</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="자동차"><span>자동차</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="IT 기기"><span>IT 기기</span><b>0</b></button>
-<button class="archive-category" type="button" data-category-filter="비즈니스"><span>비즈니스</span><b>0</b></button>
+<button class="archive-category" type="button" data-category-filter="비즈니스"><span>비즈니스</span><b>1</b></button>
 <button class="archive-category" type="button" data-category-filter="라이프"><span>라이프</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="기타"><span>기타</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="AI 실습 · 교육"><span>AI 실습 · 교육</span><b>0</b></button>
@@ -1005,12 +1008,12 @@ footer {
         <section class="archive-side-card archive-side-categories">
           <div class="archive-side-label">CATEGORY</div>
           <div class="archive-category-list">
-<button class="archive-category" type="button" data-category-filter="all"><span>전체</span><b>0</b></button>
+<button class="archive-category" type="button" data-category-filter="all"><span>전체</span><b>1</b></button>
 <button class="archive-category" type="button" data-category-filter="AI"><span>AI</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="게임"><span>게임</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="자동차"><span>자동차</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="IT 기기"><span>IT 기기</span><b>0</b></button>
-<button class="archive-category" type="button" data-category-filter="비즈니스"><span>비즈니스</span><b>0</b></button>
+<button class="archive-category" type="button" data-category-filter="비즈니스"><span>비즈니스</span><b>1</b></button>
 <button class="archive-category" type="button" data-category-filter="라이프"><span>라이프</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="기타"><span>기타</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="AI 실습 · 교육"><span>AI 실습 · 교육</span><b>0</b></button>
@@ -1048,12 +1051,12 @@ footer {
         </div>
 
         <div class="archive-mobile-categories" aria-label="보고서 분류">
-<button class="archive-category" type="button" data-category-filter="all"><span>전체</span><b>0</b></button>
+<button class="archive-category" type="button" data-category-filter="all"><span>전체</span><b>1</b></button>
 <button class="archive-category" type="button" data-category-filter="AI"><span>AI</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="게임"><span>게임</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="자동차"><span>자동차</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="IT 기기"><span>IT 기기</span><b>0</b></button>
-<button class="archive-category" type="button" data-category-filter="비즈니스"><span>비즈니스</span><b>0</b></button>
+<button class="archive-category" type="button" data-category-filter="비즈니스"><span>비즈니스</span><b>1</b></button>
 <button class="archive-category" type="button" data-category-filter="라이프"><span>라이프</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="기타"><span>기타</span><b>0</b></button>
 <button class="archive-category" type="button" data-category-filter="AI 실습 · 교육"><span>AI 실습 · 교육</span><b>0</b></button>
@@ -1065,10 +1068,23 @@ footer {
         </div>
         <div class="archive-posts" id="archivePosts">
 
-      <div class="archive-empty" id="archiveNoReports" style="padding:48px 16px;text-align:center">
-          <h3>아직 올라온 보고서가 없습니다.</h3>
-          <p>새 보고서를 올리면 이곳에 최신순으로 추가됩니다.</p>
-        </div>
+      <article class="archive-post" data-report-item data-report-id="261210-marketing-core-guide" data-report-public-id="261210-marketing-core-guide" data-category="비즈니스" data-tag-keys="마케팅코어|마케팅|워크시트" data-created-at="2026-12-10T21:10:00+09:00" data-updated-at="2026-12-10T21:10:00+09:00" data-report-order="0" data-search="마케팅코어 가이드: 고객은 누구이고, 어디서 막히고, 나는 어떻게 해결하는가 송선비의 마케팅 클래스 「마케팅 코어 실습실」 워크시트를 바탕으로, 마케팅코어의 뜻과 6단계 작성 순서, 예시에서 보이는 작성 요령, 앞으로 마케팅할 때 쓰는 방법을 정리했습니다. 마케팅코어 마케팅 워크시트">
+        <a class="archive-post-link" href="../reports/261210-marketing-core-guide/">
+          <div class="archive-post-number" aria-label="게시글 번호">1</div>
+          <div class="archive-post-copy">
+            <div class="archive-post-meta">
+              <span class="archive-post-category">비즈니스</span>
+              <span>261210</span>
+              <span>출처 2개</span>
+            </div>
+            <h2>마케팅코어 가이드: 고객은 누구이고, 어디서 막히고, 나는 어떻게 해결하는가</h2>
+            <p>송선비의 마케팅 클래스 「마케팅 코어 실습실」 워크시트를 바탕으로, 마케팅코어의 뜻과 6단계 작성 순서, 예시에서 보이는 작성 요령, 앞으로 마케팅할 때 쓰는 방법을 정리했습니다.</p>
+            <div class="archive-tags"><span>#마케팅코어</span><span>#마케팅</span><span>#워크시트</span></div>
+          </div>
+        </a>
+        <button class="archive-share-button" type="button" data-report-share data-report-share-url="../reports/261210-marketing-core-guide/" data-share-state="share" aria-label="마케팅코어 가이드: 고객은 누구이고, 어디서 막히고, 나는 어떻게 해결하는가 보고서 링크 복사" title="링크 복사"><span class="archive-share-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 15V3"></path><path d="m8 7 4-4 4 4"></path><path d="M5 10v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9"></path></svg></span><span class="archive-share-status" aria-live="polite"></span></button>
+      </article>
+
         </div>
         <section class="archive-private-library" id="archivePrivateLibrary" aria-labelledby="archivePrivateLibraryTitle" hidden>
           <div class="archive-private-library-head">
